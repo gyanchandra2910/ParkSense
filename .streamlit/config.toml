@@ -1,0 +1,11 @@
+[theme]
+# Deep Police Navy Blue Background
+backgroundColor = "#0b1528"
+# Slightly lighter navy for sidebar and secondary elements
+secondaryBackgroundColor = "#112240"
+# Crisp white/silver text for readability
+textColor = "#e6f1ff"
+# Emergency Red accent color for buttons and highlights
+primaryColor = "#e74c3c"
+# Clean modern font
+font = "sans serif"
